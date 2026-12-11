@@ -10,3 +10,5 @@ elif operacja == "-":
     print ( f"{a} - {b} = {a-b}")
 elif operacja == "/":
     print ( f"{a} / {b} = {a/b}")
+elif operacja == "**" or operacja == "^":
+    print ( f"{a} ** {b} = {a**b}")
